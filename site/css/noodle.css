@@ -132,3 +132,62 @@ body {
     margin: 0 auto 45px;
     line-height: 1.05;
 }
+
+@media (max-width: 768px) {
+  #titulo-hero-integrante-pc-noodle,
+  #noodle-titulo-lore,
+  #titulo-Noodle-curiosidades-integrante,
+  #titulo-Noodle-relacionamentos-integrante {
+    font-size: 64px;
+    -webkit-text-stroke: 5px #35452D;
+    margin-bottom: 20px;
+  }
+
+  #noodle-titulo-lore,
+  #titulo-Noodle-curiosidades-integrante,
+  #titulo-Noodle-relacionamentos-integrante {
+    -webkit-text-stroke: 5px #FD651B;
+  }
+
+  #titulo-Noodle-relacionamentos-integrante {
+    padding-bottom: 16px;
+  }
+
+  #titulo-Noodle-fases-integrante {
+    font-size: 56px;
+    -webkit-text-stroke: 5px #35452D;
+    max-width: 100%;
+    margin-bottom: 24px;
+  }
+
+  #noodle {
+    font-size: 17px;
+    padding: 12px;
+    margin-top: 16px;
+    border-width: 6px;
+  }
+
+  #noodle-corpo-lore {
+    margin: 0 16px 40px;
+    padding: 16px;
+    font-size: 17px;
+    border-width: 6px;
+  }
+
+  #noodle-crianca,
+  #caixa-noodle {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    margin: 16px auto;
+  }
+
+  .banner-noodle-historia {
+    height: 140px;
+  }
+
+  .noodle-pos-curiosidades {
+    height: 200px;
+  }
+}

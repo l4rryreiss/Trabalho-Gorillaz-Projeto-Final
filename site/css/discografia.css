@@ -16,7 +16,7 @@
 
 #hero-discografia-banner {
     width: 100%;
-    height: auto;
+    height: auto;   
     display: block;
 }
 
@@ -203,3 +203,79 @@
 
 
 
+@media (max-width: 768px) {
+  .discografia {
+    min-height: auto;
+    padding: 40px 16px;
+  }
+
+  .discografia-gorillaz-home-titulo {
+    font-size: 64px;
+    margin-bottom: 20px;
+    line-height: 1;
+  }
+
+  .palco {
+    width: 100%;
+    max-width: 340px;
+    height: 220px;
+  }
+
+  .album,
+  .album.centro {
+    width: 170px;
+    height: 170px;
+    margin-left: -85px;
+  }
+
+  .album.esquerda {
+    width: 120px;
+    height: 120px;
+    margin-left: -165px;
+  }
+
+  .album.direita {
+    width: 120px;
+    height: 120px;
+    margin-left: 45px;
+  }
+
+  .seta {
+    font-size: 32px;
+    padding: 8px;
+    top: 75px;
+  }
+
+  #anterior {
+    left: 4px;
+  }
+
+  #proximo {
+    right: 4px;
+  }
+
+  #titulo {
+    font-size: 48px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    line-height: 1;
+  }
+
+  .informacoes-album {
+    width: 100%;
+    margin: 20px auto;
+    padding: 18px 16px;
+    border-radius: 16px;
+  }
+
+  .informacoes-album h2 {
+    font-size: 28px;
+    margin-top: 18px;
+    margin-bottom: 10px;
+  }
+
+  #musicas {
+    padding: 18px 20px 18px 34px;
+    font-size: 15px;
+  }
+}

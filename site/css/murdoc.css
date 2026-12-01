@@ -133,3 +133,52 @@ body
     max-width: 500px;
     margin: 0 auto 45px;
 }
+@media (max-width: 768px) {
+  #titulo-hero-integrante-pc-murdoc,
+  #murdoc-titulo-lore,
+  #titulo-murdoc-curiosidades-integrante,
+  #titulo-murdoc-relacionamentos-integrante {
+    font-size: 64px;
+    margin-bottom: 20px;
+  }
+
+  #titulo-murdoc-fases-integrante {
+    font-size: 56px;
+    max-width: 100%;
+    margin-bottom: 24px;
+  }
+
+  #borda-murdoc-pc {
+    margin: 20px 0 0 0;
+    border-width: 4px;
+  }
+
+  #murdoc-corpo-lore {
+    font-size: 17px;
+    border-width: 6px;
+  }
+
+  .divisao-murdoc {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  #murdoc-texto-lore {
+    margin: 12px 0;
+  }
+
+  #murdoc-bebe,
+  #murdoc-e-pai,
+  #murdoc-pre-gorillaz,
+  #kong,
+  #Sketch-de-Russel,
+  #D-e-paula-murdoc {
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .murdoc-pos-curiosidades {
+    height: 200px;
+  }
+}

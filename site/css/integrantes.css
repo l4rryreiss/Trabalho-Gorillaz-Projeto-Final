@@ -217,3 +217,98 @@
     align-items: center;
     justify-content: center;
 }
+@media (max-width: 768px) {
+  .hero-integrante {
+    flex-direction: column;
+    padding: 36px 20px;
+    gap: 20px;
+  }
+
+  .hero-integrante-imagem {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .nome-integrantes {
+    margin-top: 0;
+    font-size: 64px;
+  }
+
+  .quote {
+    font-size: 20px;
+    margin-left: 0;
+  }
+
+  .descricao-personagem-hero-integrantes {
+    font-size: 16px;
+    margin: 20px 0 0 0;
+    text-align: left;
+  }
+
+  .corpo-lore {
+    margin: 20px 16px;
+    padding: 20px;
+    font-size: 17px;
+    text-align: left;
+  }
+
+  .ul-integrantes li {
+    font-size: 18px;
+  }
+
+  .banner-exclusivo-mobile-integrantes {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .banner-visualizer-final {
+    height: 260px;
+  }
+
+  .corpo-relacionamentos {
+    gap: 72px;
+    margin-top: 56px;
+  }
+
+  .chart-relacionamento {
+    grid-template-columns: 1fr 1fr;
+    padding: 52px 16px 20px;
+  }
+
+  .titulo-chart-de-relacionamento-integrantes {
+    font-size: 46px;
+    top: -42px;
+    -webkit-text-stroke: 5px #211D23;
+  }
+
+  .icons-chart-relacionamento {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    grid-column: 1 / -1;
+  }
+
+  .icons-chart-relacionamento img:first-child,
+  .icons-chart-relacionamento img:last-child {
+    grid-column: auto;
+    width: 72px;
+    height: 72px;
+  }
+
+  .chart-relacionamento p {
+    grid-column: 1 / -1;
+    font-size: 17px;
+  }
+
+  .corpo-fases-integrantes {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .coluna {
+    max-width: 280px;
+    gap: 28px;
+  }
+}

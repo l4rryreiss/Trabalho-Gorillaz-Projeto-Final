@@ -15,7 +15,7 @@
   }
 
   body {
-    font-family:'montserrat', sans-serif;
+    font-family:'montserrat', sans-serif; 
     background-color: #F0EBE3;
     color: #211D23;
     line-height: 1.6;
@@ -170,3 +170,117 @@
 
 
   
+@media (max-width: 768px) {
+  header {
+    padding: 0 20px;
+    height: 75px;
+    position: relative;
+  }
+
+  header > a img {
+    height: 95px;
+    margin-bottom: 10px;
+  }
+
+  #logo-escrita-header {
+    height: 170px;
+    margin-top: 90px;
+  }
+
+  .botao-atalhos--mobile {
+    display: flex;
+    align-items: center;
+  }
+
+  .menu-button {
+    background: none;
+    border: none;
+    color: #F0EBE3;
+    font-size: 32px;
+    cursor: pointer;
+    padding: 4px 8px;
+  }
+
+  #atalhos-header {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background-color: #211D23;
+    border-top: 2px solid #35452D;
+    padding: 12px 24px 20px 24px;
+    z-index: 999;
+  }
+
+  #atalhos-header.ativo {
+    display: flex;
+  }
+
+  #atalhos-header > a,
+  .dropdown-atalho-nome {
+    width: 100%;
+    padding: 12px 0;
+    font-size: 22px;
+    border-bottom: 1px solid rgba(240, 235, 227, 0.12);
+  }
+
+  .dropdown-integrantes {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dropdown-integrantes:hover .dropdown-conteudo {
+    display: none;
+  }
+
+  .dropdown-integrantes.aberto .dropdown-conteudo {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .dropdown-conteudo {
+    position: static;
+    transform: none;
+    width: 100%;
+    padding: 4px 0 8px 16px;
+  }
+
+  .dropdown-conteudo a {
+    text-align: left;
+    font-size: 20px;
+    padding: 8px 0;
+    background-color: transparent;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 24px;
+    gap: 24px;
+  }
+
+  .coluna-footer {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 0;
+  }
+
+  .coluna-footer h3 {
+    font-size: 36px;
+  }
+
+  .integrantes-footer {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .link-footer {
+    font-size: 20px;
+  }
+}

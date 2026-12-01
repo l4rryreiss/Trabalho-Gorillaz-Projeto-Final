@@ -147,3 +147,70 @@
 #larry-card .texto-card-contribuicao {
   border-color: #EC5D74;
 }
+
+
+@media (max-width: 768px) {
+  .hero-devs {
+    min-height: auto;
+    padding: 40px 16px;
+  }
+
+  #titulo-devs {
+    font-size: 64px;
+    margin-bottom: 20px;
+    line-height: 1;
+    -webkit-text-stroke: 5px #35452D;
+  }
+
+  .caixa-texto-devs {
+    padding: 20px 16px;
+    border-width: 6px;
+  }
+
+  .caixa-texto-devs p {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .corpo-devs {
+    padding: 40px 16px;
+  }
+
+  .cards {
+    gap: 28px;
+  }
+
+  .card-dev {
+    grid-template-columns: 1fr;
+    padding: 20px 16px;
+    gap: 20px;
+  }
+
+  .nome-dev {
+    font-size: 56px;
+    line-height: 1;
+    -webkit-text-stroke: 4px #FD651B;
+  }
+
+  #gabriel-card .nome-dev {
+    -webkit-text-stroke: 4px #FD651B;
+  }
+
+  #thauany-card .nome-dev {
+    -webkit-text-stroke: 4px #714B66;
+  }
+
+  #larry-card .nome-dev {
+    -webkit-text-stroke: 4px #EC5D74;
+  }
+
+  .texto-card-contribuicao {
+    padding: 16px;
+    border-width: 4px;
+  }
+
+  .contribuicao {
+    font-size: 17px;
+    line-height: 1.45;
+  }
+}
