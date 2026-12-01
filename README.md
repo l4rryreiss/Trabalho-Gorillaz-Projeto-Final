@@ -21,9 +21,9 @@ arquivos_relacionados: CHANGELOG.md, docs/uso-de-IA.md, docs/versoes/v1.0-final.
 
 ## Links
 
-- **Site publicado (GitHub Pages):** [https://USUARIO.github.io/projeto-final-lp2/](https://USUARIO.github.io/projeto-final-lp2/)
+- **Site publicado (GitHub Pages):** [[https://USUARIO.github.io/projeto-final-lp2/](https://USUARIO.github.io/projeto-final-lp2/)](https://l4rryreiss.github.io/Trabalho-Gorillaz-Projeto-Final/)
 - **Protótipo no Figma:** https://www.figma.com/design/278Vj83CcRSjn0120SSEYw/TRABALHO-FINAL-GILBERTO-GORILLAZ?node-id=0-1&t=ZC9ORut0v2OF3KQX-1
-- **Apresentação:** [link dos slides]
+- **Apresentação:** Não há.
 
 ## Estrutura do repositório
 
