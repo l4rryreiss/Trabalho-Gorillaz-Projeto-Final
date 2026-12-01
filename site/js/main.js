@@ -10,7 +10,7 @@ const saibaMais = document.getElementById("saibaMais");
 
 const nomes = [
     "Cracker Island",
-    "Gorrilaz",
+    "Gorillaz",
     "Demon Days",
     "Humanz",
     "Plastic Beach",
