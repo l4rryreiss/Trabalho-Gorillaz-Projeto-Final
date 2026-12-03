@@ -2,221 +2,475 @@
     font-family: 'Gorillaz';
     src: url('../assets/fonte/gorillaz_1.ttf') format('truetype');
 }
-/*h1 {
-    font-family: 'Gorillaz', truetype;
-} (você coloca isso na section que vai ter a fonte*/ 
 
-
-@font-face {
-    font-family: 'Gorillaz';
-    src: url('../assets/fonte/gorillaz_1.ttf') format('truetype');
-}
-
-
-
-
+/* HERO - ORIGEM */
 .hero-sobre {
     width: 100%;
-    height: 230px;
+    height: 310px;
     position: relative;
     overflow: hidden;
+    background-color: #211D23;
 }
 
 .hero-sobre img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center 62%;
+    display: block;
 }
 
 .hero-sobre h1 {
     position: absolute;
-    bottom: 0;
-    left: 40px;
+    bottom: 2px;
+    left: 24px;
     margin: 0;
     font-family: 'Gorillaz', sans-serif;
-    font-size: 90px;
+    font-size: 150px;
     color: #F0EBE3;
+    -webkit-text-stroke: 3.5px #211D23;
+    paint-order: stroke fill;
+    text-shadow: 2px 2px 0 #211D23;
 }
 
-
-
-
-
+/* INTRODUÇÃO PÓS-HERO */
 .texto-pos-hero-sobre {
-    width: 80%;
-    margin: 50px auto;
-    padding: 30px 0;
+    width: 100% ;
+    background-color: #F0EBE3;
+    padding: 36px 20px 0;
 }
 
-.texto-pos-hero-sobre p {
+.texto-pos-hero-sobre > p {
     background-color: #FD651B;
     color: #F0EBE3;
-    border: 5px solid #EC5D74;
-    border-radius: 12px;
-    padding: 20px;
-    font-size: 18px;
-    max-width: 80%;
-    margin: 0 auto;
-    text-align: justify;
+    border: 10px solid #EC5D74;
+    outline: 2px solid rgba(253, 101, 27, 0.35);
+    border-radius: 16px;
+    padding: 20px 24px;
+    font-size: 24px;
+    max-width: 580px;
+    margin: 0 auto 36px;
+    text-align: left;
 }
 
-
-
-
+/* FAIXA ROSA - INFLUÊNCIA */
 .influencia {
     background-color: #EC5D74;
-    padding: 30px;
-    margin-bottom: 25px;
+    padding: 28px 24px 40px;
+    margin-left: -20px;
+    margin-right: -20px;
+    
 }
 
 .citacao {
-    margin-bottom: 25px;
+    max-width: 920px;
+    margin: 0 auto 20px;
 }
 
 #uma-banda {
     font-family: 'Gorillaz', sans-serif;
-    color: #211D23;
-    font-size: 65px;
-    padding: 10px;
+    color: #35452D;
+    font-size: 150px;
+    line-height: 0.95;
+    -webkit-text-stroke: 10px #211D23;
+    paint-order: stroke fill;
+    margin-bottom: 42px;
 }
 
 .texto-branco {
     color: #F0EBE3;
-    padding: 10px;
 }
 
 #quote {
     color: #F0EBE3;
-    font-size: 20px;
-    margin-bottom: 10px;
+    font-size: 24px;
+    margin-bottom: 6px;
 }
 
 #dazed-magazine {
     color: #F0EBE3;
-    font-size: 16px;
-    margin-bottom: 25px;
+    font-size: 14px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
 }
 
 .texto-influencia {
     background-color: #FD651B;
-    border: 5px solid #35452D;
-    border-radius: 24px;
-    padding: 20px;
-    max-width: 90%;
+    border: 10px solid #FD651B;
+    outline: 10px solid #714B66;
+    border-radius: 18px;
+    padding: 18px 22px;
+    max-width: 580px;
     margin: 0 auto;
 }
 
 .texto-influencia p {
     color: #211D23;
-    font-size: 18px;
+    font-size: 24px;
+    line-height: 1.45;
     margin-bottom: 10px;
 }
 
 .texto-influencia ul {
-    padding-left: 25px;
+    list-style-type: circle;
+    padding-left: 20px;
     color: #211D23;
+    font-size: 24px;
+    line-height: 1.45;
 }
 
+.texto-influencia li {
+    margin-bottom: 4px;
+}
 
-
-
+/* BANNERS */
 .banners-sobre {
     width: 100%;
     display: flex;
+    flex-direction: column;
+    
     margin: 0 auto;
+    background-color: #211D23;
 }
 
 .banners-sobre img {
-    width: 50%;
-    height: auto;
-    display: block;
+    width: 100%;
+    height: 350px;
+    position: relative;
+    overflow: hidden;
     object-fit: cover;
 }
-
-
-
-
+.banner1 {
+    object-position: center 20%;
+}
+.banner3 {
+    object-position: center 10%;
+}
+/* COLLABS */
 .collabs {
     background-color: #211D23;
-    padding: 50px 20px;
+    padding: 44px 24px 60px;
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 35px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 100%;
+    margin: 0 auto;
+    align-items: stretch;
 }
 
-
-
 .introducao-collabs-sobre {
-    grid-column: 1 / 3;
-    text-align: center;
-    max-width: 900px;
-    margin: 0 auto;
+    grid-column: 1 / -1;
+    max-width: 620px;
+    margin: 0 auto 8px;
     color: #F0EBE3;
+    text-align: left;
 }
 
 .introducao-collabs-sobre .titulo {
     font-family: 'Gorillaz', sans-serif;
-    font-size: 70px;
-    color: #FD651B;
-    margin-bottom: 10px;
+    font-size: 150px;
+    line-height: 0.95;
+    color: #EC5D74;
+    -webkit-text-stroke: 10px #F0EBE3;
+    paint-order: stroke fill;
+    margin-bottom: 40px;
+    text-align: left;
 }
 
 .introducao-collabs-sobre h3 {
-    font-size: 24px;
-    color: #EC5D74;
-    margin-bottom: 15px;
+    font-size: 25px;
+    font-weight: 400;
+    color: #F0EBE3;
+    opacity: 0.85;
+    margin-bottom: 16px;
 }
 
 .introducao-collabs-sobre p {
-    font-size: 18px;
-    text-align: justify;
+    background-color: #35452D;
+    color: #F0EBE3;
+    border: 10px solid #FD651B;
+    border-radius: 16px;
+    padding: 16px 20px;
+    font-size: 24px;
     line-height: 1.5;
+    text-align: left;
 }
-
-
-
 
 .coluna-exclusivo-pc,
 .collabs .coluna {
     display: flex;
     flex-direction: column;
-    gap: 35px;
+    align-items: center;
+    gap: 24px;
     width: 100%;
-    max-width: 260px;
-    margin: 0 auto;
+    height: 100%;
 }
 
-
-
-
 .collabs #artista {
-    background-color: #211D23;
-    border: 3px solid #EC5D74;
+    background-color: #EC5D74;
+    border: none;
+    padding: 16px 16px 0;
     display: flex;
     flex-direction: column;
+    align-items: center;
     width: 100%;
-    height: 260px;
+    max-width: 260px;
+    flex: 1;
+    box-sizing: border-box;
+    overflow: hidden;
 }
 
 .collabs #artista img {
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+    object-position: center top;
+    border: 2.5px solid #211D23;
     display: block;
+    box-sizing: border-box;
 }
 
-
 #nome-artista-collabs-sobre {
-    color: #F0EBE3;
+    color: #FD651B;
     font-family: 'Gorillaz', sans-serif;
     font-size: 24px;
+    line-height: 1.05;
     text-align: center;
     padding: 10px 8px;
+    margin: 12px 0 0;
+    margin-top: auto;
+    background-color: #211D23;
+    width: calc(100% + 32px);
+    box-sizing: border-box;
+    -webkit-text-stroke: 0.6px #211D23;
+    paint-order: stroke fill;
+}
+
+/* CRIADORES - QUEM ESTÁ POR TRÁS */
+.criadores {
+    background-color: #F0EBE3;
+    padding: 40px 20px 56px;
+}
+
+.criadores nav.titulo {
+    max-width: 1120px;
+    margin: 0 auto 20px;
+}
+
+.criadores h1.titulo {
+    font-family: 'Gorillaz', sans-serif;
+    font-size: 150px;
+    color: #FD651B;
+    -webkit-text-stroke: 10px #35452D;
+    paint-order: stroke fill;
+    text-align: left;
     margin: 0;
 }
 
+.criadores nav.criadores {
+    background-color: #EC5D74;
+    border: 10px solid #FD651B;
+    border-radius: 24px;
+    padding: 24px 20px;
+    max-width: 840px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
 
-.banner-sobre {
-    width: 100%;
+.Damon,
+.Jamie {
+    background-color: #211D23;
+    border-radius: 14px;
+    padding: 18px;
+    display: grid;
+    grid-template-columns: 135px 1fr;
+    grid-template-areas:
+        "foto titulo"
+        "foto texto";
+    column-gap: 16px;
+    row-gap: 6px;
+    align-items: start;
+}
 
+.Damon img,
+.Jamie img {
+    grid-area: foto;
+    width: 135px;
+    height: 135px;
+    object-fit: cover;
+    object-position: center top;
+    border: 5px solid #FD651B;
+    border-radius: 10px;
+    display: block;
+}
+
+.nome-do-criador {
+    font-family: 'Gorillaz', sans-serif;
+    font-size: 44px;
+    color: #EC5D74;
+    -webkit-text-stroke: 5px #F0EBE3;
+    paint-order: stroke fill;
+    margin: 0;
+}
+
+.Damon p,
+.Jamie p {
+    grid-area: texto;
+    color: #F0EBE3;
+    font-size: 24px;
+    line-height: 1.45;
+    margin: 0;
+    text-align: left;
+}
+
+/* RESPONSIVIDADE MOBILE */
+@media (max-width: 768px) {
+    html,
+    body {
+        overflow-x: hidden;
+        max-width: 100%;
+    }
+
+    .hero-sobre {
+        height: 220px;
+    }
+
+    .hero-sobre h1 {
+        font-size: 46px;
+        left: 14px;
+        bottom: 4px;
+        line-height: 1;
+        overflow-wrap: normal;
+        word-break: normal;
+        hyphens: none;
+    }
+
+    .texto-pos-hero-sobre {
+        padding: 24px 16px 0;
+        box-sizing: border-box;
+    }
+
+    .texto-pos-hero-sobre > p {
+        max-width: 100%;
+        padding: 16px;
+        font-size: 14px;
+        margin-bottom: 24px;
+        box-sizing: border-box;
+        overflow-wrap: normal;
+        word-break: normal;
+        hyphens: none;
+    }
+
+    .influencia {
+        padding: 24px 16px 32px;
+        margin-left: -16px;
+        margin-right: -16px;
+    }
+
+    #uma-banda {
+        font-size: 38px;
+        line-height: 1;
+        overflow-wrap: normal;
+        word-break: normal;
+        hyphens: none;
+    }
+
+    .texto-influencia {
+        max-width: 100%;
+        padding: 16px;
+        box-sizing: border-box;
+    }
+
+    .collabs {
+        padding: 32px 16px 44px;
+        gap: 18px;
+        box-sizing: border-box;
+    }
+
+    .introducao-collabs-sobre .titulo {
+        font-size: 44px;
+        line-height: 1;
+        overflow-wrap: normal;
+        word-break: normal;
+        hyphens: none;
+    }
+
+    .introducao-collabs-sobre p {
+        font-size: 13px;
+        padding: 14px;
+        box-sizing: border-box;
+        overflow-wrap: normal;
+        word-break: normal;
+        hyphens: none;
+    }
+
+    .collabs #artista {
+        max-width: 100%;
+        padding: 12px 12px 0;
+    }
+
+    #nome-artista-collabs-sobre {
+        font-size: 19px;
+        width: calc(100% + 24px);
+        padding: 8px 6px;
+        overflow-wrap: normal;
+        word-break: normal;
+        hyphens: none;
+    }
+
+    .criadores {
+        padding: 32px 16px 44px;
+        box-sizing: border-box;
+    }
+
+    .criadores h1.titulo {
+        font-size: 42px;
+        line-height: 1;
+        overflow-wrap: normal;
+        word-break: normal;
+        hyphens: none;
+    }
+
+    .criadores nav.criadores {
+        padding: 16px 12px;
+        border-radius: 18px;
+        box-sizing: border-box;
+    }
+
+    .Damon,
+    .Jamie {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "titulo"
+            "foto"
+            "texto";
+        justify-items: center;
+        padding: 14px;
+    }
+
+    .Damon img,
+    .Jamie img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .nome-do-criador {
+        font-size: 30px;
+        text-align: center;
+        overflow-wrap: normal;
+        word-break: normal;
+        hyphens: none;
+    }
+
+    .Damon p,
+    .Jamie p {
+        font-size: 16px;
+        text-align: left;
+        overflow-wrap: normal;
+        word-break: normal;
+        hyphens: none;
+    }
 }
