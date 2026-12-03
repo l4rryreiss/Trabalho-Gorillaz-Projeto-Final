@@ -150,67 +150,110 @@
 
 
 @media (max-width: 768px) {
+  html,
+  body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
   .hero-devs {
     min-height: auto;
     padding: 40px 16px;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   #titulo-devs {
-    font-size: 64px;
+    font-size: 48px;
     margin-bottom: 20px;
-    line-height: 1;
-    -webkit-text-stroke: 5px #35452D;
+    line-height: 1.05;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    max-width: 100%;
+    -webkit-text-stroke: 4px #35452D;
   }
 
   .caixa-texto-devs {
     padding: 20px 16px;
     border-width: 6px;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   .caixa-texto-devs p {
     font-size: 18px;
     line-height: 1.5;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
   }
 
   .corpo-devs {
     padding: 40px 16px;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   .cards {
     gap: 28px;
+    max-width: 100%;
   }
 
   .card-dev {
     grid-template-columns: 1fr;
     padding: 20px 16px;
     gap: 20px;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .card-dev > *,
+  .coluna-midia,
+  .coluna-info {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .musica-spotify iframe {
+    width: 100%;
+    max-width: 100%;
   }
 
   .nome-dev {
-    font-size: 56px;
-    line-height: 1;
-    -webkit-text-stroke: 4px #FD651B;
+    font-size: 44px;
+    line-height: 1.05;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    max-width: 100%;
+    -webkit-text-stroke: 3px #FD651B;
   }
 
   #gabriel-card .nome-dev {
-    -webkit-text-stroke: 4px #FD651B;
+    -webkit-text-stroke: 3px #FD651B;
   }
 
   #thauany-card .nome-dev {
-    -webkit-text-stroke: 4px #714B66;
+    -webkit-text-stroke: 3px #714B66;
   }
 
   #larry-card .nome-dev {
-    -webkit-text-stroke: 4px #EC5D74;
+    -webkit-text-stroke: 3px #EC5D74;
   }
 
   .texto-card-contribuicao {
     padding: 16px;
     border-width: 4px;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   .contribuicao {
     font-size: 17px;
     line-height: 1.45;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
   }
 }

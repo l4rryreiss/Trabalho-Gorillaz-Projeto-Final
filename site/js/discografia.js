@@ -1,32 +1,17 @@
-
-
 const albuns = document.querySelectorAll(".album");
 
-
-
-
 const titulo = document.getElementById("titulo");
-
 const anterior = document.getElementById("anterior");
-
 const proximo = document.getElementById("proximo");
-
 const informacoes = document.getElementById("informacoes");
-
 const descricao = document.getElementById("descricao");
-
 const musicas = document.getElementById("musicas");
 
-
 const dadosAlbuns = [
-
     {
         nome: "Gorillaz",
-
         informacoes: "Álbum de estreia do Gorillaz - 2001",
-
         descricao: "O primeiro álbum apresenta o universo musical do Gorillaz, misturando hip-hop, rock alternativo, dub e música eletrônica.",
-
         musicas: [
             "Re-Hash",
             "5/4",
@@ -44,13 +29,11 @@ const dadosAlbuns = [
             "Slow Country",
             "M1 A1"
         ]
-
     },
-
     {
         nome: "Demon Days",
         informacoes: "Segundo álbum de estúdio - 2005",
-        descricao: " Mais sombrio e conceitual que seu antecessor, Demon Days explora temas como guerra, consumismo, violência, degradação ambiental e decadência social. Produzido em colaboração com Danger Mouse, o álbum combina hip-hop, rock, eletrônica e elementos de música mundial. Entre seus maiores destaques estão Feel Good Inc., DARE e Dirty Harry.",
+        descricao: "Mais sombrio e conceitual que seu antecessor, Demon Days explora temas como guerra, consumismo, violência, degradação ambiental e decadência social. Produzido em colaboração com Danger Mouse, o álbum combina hip-hop, rock, eletrônica e elementos de música mundial. Entre seus maiores destaques estão Feel Good Inc., DARE e Dirty Harry.",
         musicas: [
             "Intro",
             "Last Living Souls",
@@ -69,12 +52,11 @@ const dadosAlbuns = [
             "Demon Days"
         ]
     },
-
     {
         nome: "Plastic Beach",
         informacoes: "Terceiro álbum de estúdio - 2010",
         descricao: "Construído em torno de uma ilha artificial formada por lixo e resíduos plásticos, Plastic Beach aborda a poluição, o consumismo e a relação destrutiva da humanidade com o meio ambiente. Musicalmente, é um dos projetos mais ambiciosos da banda, reunindo pop, hip-hop, eletrônica, orquestrações e influências de diferentes culturas. O disco conta com participações de artistas como Snoop Dogg, Lou Reed, Bobby Womack e Little Dragon.",
-        musicas: [        
+        musicas: [
             "Orchestral Intro",
             "Welcome to the Plastic Beach",
             "White Flag",
@@ -93,7 +75,6 @@ const dadosAlbuns = [
             "Pirate Jet"
         ]
     },
-
     {
         nome: "The Fall",
         informacoes: "Quarto álbum de estúdio - 2010",
@@ -111,10 +92,9 @@ const dadosAlbuns = [
             "Aspen Forest",
             "Bobby in Phoenix",
             "California and the Slipping of the Sun",
-            "Seattle Yodel",
+            "Seattle Yodel"
         ]
     },
-
     {
         nome: "Humanz",
         informacoes: "Quinto álbum de estúdio - 2017",
@@ -137,12 +117,11 @@ const dadosAlbuns = [
             "Interlude: Penthouse",
             "Sex Murder Party",
             "She's My Collar",
-            "Interlude: The Elephant", 	
+            "Interlude: The Elephant",
             "Hallelujah Money",
             "We Got the Power"
         ]
     },
-
     {
         nome: "The Now Now",
         informacoes: "Sexto álbum de estúdio - 2018",
@@ -154,16 +133,16 @@ const dadosAlbuns = [
             "Kansas",
             "Sorcererz",
             "Idaho",
-            "Lake Zurich",		
+            "Lake Zurich",
             "Magic City",
             "Fire Flies",
             "One Percent",
-            "Souk Eye"]
+            "Souk Eye"
+        ]
     },
-
     {
         nome: "Song Machine",
-        informacoes:  "Projeto Song Machine - 2020",
+        informacoes: "Projeto Song Machine - 2020",
         descricao: "Desenvolvido como uma série de lançamentos episódicos, Song Machine reúne músicas acompanhadas de videoclipes e participações de artistas de diferentes estilos e gerações. O projeto explora uma grande diversidade sonora, passando pelo pop, hip-hop, rock e música eletrônica. Entre os convidados estão Robert Smith, Elton John, Beck, St. Vincent e 6LACK. O álbum transforma a colaboração musical em parte central de seu formato.",
         musicas: [
             "Strange Timez",
@@ -172,7 +151,7 @@ const dadosAlbuns = [
             "Pac-Man",
             "Chalk Tablet owers",
             "The Pink Panthom",
-            "Aries",		
+            "Aries",
             "Friday 13th",
             "Dead Butterflies",
             "Désolé",
@@ -182,9 +161,9 @@ const dadosAlbuns = [
             "Severed Headed",
             "With Love To An Ex",
             "MLS",
-            "How Far?"]
+            "How Far?"
+        ]
     },
-
     {
         nome: "Cracker Island",
         informacoes: "Álbum de estúdio - 2023",
@@ -195,24 +174,24 @@ const dadosAlbuns = [
             "The Tired Influencer",
             "Silent Running",
             "New Gold",
-            "Baby Queen",	 	
+            "Baby Queen",
             "Tarantula",
-            "Tormenta"	,
+            "Tormenta",
             "Skinny Ape",
-            "Possession Island"]
+            "Possession Island"
+        ]
     },
-
     {
         nome: "The Mountain",
         informacoes: "Álbum de estúdio",
         descricao: "O nono álbum de estúdio do Gorillaz explora temas como morte, luto, transformação e espiritualidade. Inspirado pelas viagens de Damon Albarn e Jamie Hewlett pela Índia, o disco incorpora instrumentos tradicionais indianos e reúne colaboradores de diferentes países e gerações. Entre as participações estão Anoushka Shankar, Johnny Marr, Trueno, Black Thought e Sparks, além de gravações de artistas já falecidos que colaboraram com a banda.",
-        musicas: [ 
+        musicas: [
             "The Mountain",
             "The Moon Cave",
             "The Happy Dictator",
             "The Hardest Thing",
             "Orange County",
-            "The God of Lying",	 	
+            "The God of Lying",
             "The Empty Dream Machine",
             "The Manifesto",
             "The Plastic Guru",
@@ -221,87 +200,55 @@ const dadosAlbuns = [
             "The Shadowy Light",
             "Casablanca",
             "The Sweet Prince",
-            "The Sad God"]
+            "The Sad God"
+        ]
     }
-
 ];
-
-
 
 let atual = 0;
 
-
-
 function atualizarCarrossel() {
+    const total = albuns.length;
+    if (!total) return;
+
+    const esquerda = (atual - 1 + total) % total;
+    const direita = (atual + 1) % total;
 
     albuns.forEach((album, indice) => {
-
         album.className = "album";
 
         if (indice === atual) {
-
             album.classList.add("centro");
-
-        }
-
-        else if (indice === (atual - 1 + albuns.length) % albuns.length) {
-
+        } else if (indice === esquerda) {
             album.classList.add("esquerda");
-
-        }
-
-        else if (indice === (atual + 1) % albuns.length) {
-
+        } else if (indice === direita) {
             album.classList.add("direita");
-
         }
-
     });
 
+    const albumAtual = dadosAlbuns[atual];
+    if (albumAtual) {
+        titulo.textContent = albumAtual.nome;
+        informacoes.textContent = albumAtual.informacoes;
+        descricao.textContent = albumAtual.descricao;
 
-
-    titulo.textContent = dadosAlbuns[atual].nome;
-
-    informacoes.textContent = dadosAlbuns[atual].informacoes;
-
-    descricao.textContent = dadosAlbuns[atual].descricao;
-
-
-
-    musicas.innerHTML = "";
-
-    dadosAlbuns[atual].musicas.forEach((musica) => {
-
-        let item = document.createElement("li");
-
-        item.textContent = musica;
-
-        musicas.appendChild(item);
-
-    });
-
+        musicas.innerHTML = "";
+        albumAtual.musicas.forEach((musica) => {
+            const item = document.createElement("li");
+            item.textContent = musica;
+            musicas.appendChild(item);
+        });
+    }
 }
 
-
-
 proximo.addEventListener("click", () => {
-
     atual = (atual + 1) % albuns.length;
-
     atualizarCarrossel();
-
 });
-
-
 
 anterior.addEventListener("click", () => {
-
     atual = (atual - 1 + albuns.length) % albuns.length;
-
     atualizarCarrossel();
-
 });
-
-
 
 atualizarCarrossel();

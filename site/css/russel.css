@@ -145,15 +145,26 @@ body {
 }
 
 @media (max-width: 768px) {
+  html,
+  body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
   #titulo-hero-integrante-pc-russel {
-    font-size: 64px;
-    -webkit-text-stroke: 5px #FD651B;
+    font-size: 46px;
+    -webkit-text-stroke: 4px #FD651B;
     margin-top: 0;
-    line-height: 1;
+    line-height: 1.05;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    max-width: 100%;
   }
 
   .quote {
     margin-top: 16px;
+    max-width: 100%;
   }
 
   #russel {
@@ -161,11 +172,21 @@ body {
     padding: 12px;
     margin-top: 16px;
     border-width: 6px;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
   }
 
   #russel-titulo-lore {
-    font-size: 64px;
-    -webkit-text-stroke: 5px #EC5D74;
+    font-size: 46px;
+    -webkit-text-stroke: 4px #EC5D74;
+    line-height: 1.05;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    max-width: 100%;
     margin-bottom: 16px;
   }
 
@@ -174,6 +195,11 @@ body {
     padding: 16px;
     font-size: 17px;
     border-width: 6px;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
   }
 
   #russel-crianca {
@@ -182,6 +208,7 @@ body {
     width: 100%;
     max-width: 260px;
     margin: 0 auto 16px;
+    box-sizing: border-box;
   }
 
   .coluna-lore-russel {
@@ -189,33 +216,52 @@ body {
     align-items: stretch;
     gap: 14px;
     margin: 18px 0;
+    max-width: 100%;
+  }
+
+  .coluna-lore-russel > * {
+    min-width: 0;
+    max-width: 100%;
   }
 
   #russel-tiroteio {
     width: 100%;
     max-width: 280px;
     margin: 0 auto;
+    box-sizing: border-box;
   }
 
   .banner-russel-historia {
     height: 140px;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   #titulo-russel-curiosidades-integrante,
   #titulo-russel-relacionamentos-integrante {
-    font-size: 64px;
-    -webkit-text-stroke: 5px #714B66;
+    font-size: 46px;
+    -webkit-text-stroke: 4px #714B66;
+    line-height: 1.05;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    max-width: 100%;
     margin-bottom: 20px;
     padding-bottom: 16px;
   }
 
   .russel-pos-curiosidades {
     height: 200px;
+    max-width: 100%;
   }
 
   #titulo-russel-fases-integrante {
-    font-size: 56px;
-    -webkit-text-stroke: 5px #FD651B;
+    font-size: 44px;
+    -webkit-text-stroke: 4px #FD651B;
+    line-height: 1.05;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
     max-width: 100%;
     margin-bottom: 24px;
   }

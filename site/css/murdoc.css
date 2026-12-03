@@ -134,37 +134,66 @@ body
     margin: 0 auto 45px;
 }
 @media (max-width: 768px) {
+  html,
+  body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
   #titulo-hero-integrante-pc-murdoc,
   #murdoc-titulo-lore,
   #titulo-murdoc-curiosidades-integrante,
   #titulo-murdoc-relacionamentos-integrante {
-    font-size: 64px;
+    font-size: 46px;
+    line-height: 1.05;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    max-width: 100%;
     margin-bottom: 20px;
   }
 
   #titulo-murdoc-fases-integrante {
-    font-size: 56px;
+    font-size: 44px;
+    line-height: 1.05;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
     max-width: 100%;
     margin-bottom: 24px;
   }
 
   #borda-murdoc-pc {
+    padding: 10px;
     margin: 20px 0 0 0;
     border-width: 4px;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   #murdoc-corpo-lore {
     font-size: 17px;
     border-width: 6px;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   .divisao-murdoc {
     flex-direction: column;
     gap: 16px;
+    max-width: 100%;
+  }
+
+  .divisao-murdoc > * {
+    min-width: 0;
+    max-width: 100%;
   }
 
   #murdoc-texto-lore {
     margin: 12px 0;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
   }
 
   #murdoc-bebe,
